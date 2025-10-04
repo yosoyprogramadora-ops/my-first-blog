@@ -8,3 +8,4 @@
 ####
 +Crear el proyecto django-admin.exe startproject mysite .
 +mysite  setting.py cambiar la zona horario  verificar cual aqui https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
++Api token 5de5387b3a53ce78e81736c36fb8260fd7285e66
