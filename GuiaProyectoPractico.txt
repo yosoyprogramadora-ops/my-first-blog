@@ -1,0 +1,10 @@
++Crear un directorio para generar el entorno virtual ejemplo
++dentro del directorio aplicar comando para el entorno  python -m venv myvenv
++ activar el entorno myvenv\Scripts\activate
++ actualizar pip  python -m pip install --upgrade pip
++ crear dentro de directorio un txt para requerimientos 
++ dentro del txt grabar esto Django~=5.1.2
++ luego pip install -r requirements.txt  esto permitira la instalacion de  Django
+####
++Crear el proyecto django-admin.exe startproject mysite .
++mysite  setting.py cambiar la zona horario  verificar cual aqui https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
